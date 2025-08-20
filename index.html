@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabhugari Vihari's Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom styles for smooth scrolling and animations */
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #6366f1; /* Indigo-500 */
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-gray-900 shadow-lg backdrop-filter backdrop-blur-lg bg-opacity-70">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo/Name -->
+            <a href="#hero" class="text-2xl font-bold text-indigo-500">Prabhugari Vihari</a>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-400 focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+
+            <!-- Desktop Navigation Links -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="nav-link text-lg font-medium text-gray-300">About</a>
+                <a href="#skills" class="nav-link text-lg font-medium text-gray-300">Skills</a>
+                <a href="#projects" class="nav-link text-lg font-medium text-gray-300">Projects</a>
+                <a href="#certifications" class="nav-link text-lg font-medium text-gray-300">Certifications</a>
+                <a href="#blog" class="nav-link text-lg font-medium text-gray-300">Blog</a>
+                <a href="#interests" class="nav-link text-lg font-medium text-gray-300">Interests</a>
+                <a href="#contact" class="nav-link text-lg font-medium text-gray-300">Contact</a>
+            </div>
+        </nav>
+        <!-- Mobile Menu (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 py-4 px-6 transition-all duration-300">
+            <a href="#about" class="block py-2 text-lg font-medium text-gray-300 nav-link">About</a>
+            <a href="#skills" class="block py-2 text-lg font-medium text-gray-300 nav-link">Skills</a>
+            <a href="#projects" class="block py-2 text-lg font-medium text-gray-300 nav-link">Projects</a>
+            <a href="#certifications" class="block py-2 text-lg font-medium text-gray-300 nav-link">Certifications</a>
+            <a href="#blog" class="block py-2 text-lg font-medium text-gray-300 nav-link">Blog</a>
+            <a href="#interests" class="block py-2 text-lg font-medium text-gray-300 nav-link">Interests</a>
+            <a href="#contact" class="block py-2 text-lg font-medium text-gray-300 nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 md:py-24">
+        <!-- Hero Section -->
+        <section id="hero" class="flex flex-col items-center justify-center min-h-screen text-center pt-24 md:pt-0">
+            <div>
+                <p class="text-indigo-400 text-lg md:text-xl font-medium mb-2">Hello, I'm</p>
+                <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-4">
+                    Prabhugari Vihari
+                </h1>
+                <p class="text-gray-400 text-xl md:text-2xl mb-8 max-w-lg mx-auto">
+                    A Third-year B.E. Computer Science student with expertise in AI-powered web applications.
+                </p>
+                <a href="#projects" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform duration-300 transform hover:scale-105">
+                    View My Work
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 md:py-32">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">About Me</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-4">
+                        Third-year B.E. Computer Science student with a 9.14 CGPA, proficient in Python, JavaScript, Java, C, and Docker. I have expertise in AI-powered web applications and am eager to contribute to innovative software solutions through strong problem-solving and Agile collaboration.
+                    </p>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        I am certified in AI, Java, and C programming through NPTEL and Infosys, and I've also secured 17th place in CBIT Hackweek, demonstrating strong teamwork.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-24 md:py-32">
+            <h2 class="text-4xl md:text-5xl font-bold text-white text-center mb-12">My Skills</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Skill Card 1: Programming Languages -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                    <div class="text-indigo-400 text-5xl mb-4">
+                        <span role="img" aria-label="code">💻</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Programming Languages</h3>
+                    <p class="text-gray-400 mt-2 text-sm">Python, JavaScript, Java, C, C++, R, SQL</p>
+                </div>
+                <!-- Skill Card 2: Frameworks & Libraries -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                    <div class="text-indigo-400 text-5xl mb-4">
+                        <span role="img" aria-label="frameworks">🏗️</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Frameworks & Libraries</h3>
+                    <p class="text-gray-400 mt-2 text-sm">Angular, Flask, Node.js, Express, React, Pandas, Matplotlib, Deepgram API</p>
+                </div>
+                <!-- Skill Card 3: Tools -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                    <div class="text-indigo-400 text-5xl mb-4">
+                        <span role="img" aria-label="tools">🛠️</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Tools</h3>
+                    <p class="text-gray-400 mt-2 text-sm">Git, Docker, VS Code, GitHub Actions, MongoDB</p>
+                </div>
+                <!-- Skill Card 4: Concepts -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                    <div class="text-indigo-400 text-5xl mb-4">
+                        <span role="img" aria-label="concepts">💡</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Concepts</h3>
+                    <p class="text-gray-400 mt-2 text-sm">Data Structures, Algorithms, Web Development, AI, REST APIs, Agile Methodologies, Database Systems, Cloud Computing</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24 md:py-32">
+            <h2 class="text-4xl md:text-5xl font-bold text-white text-center mb-12">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project Card 1: Dockerized Flask Application -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">Dockerized Flask Application</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Deployed a scalable web app in a Docker container, optimizing deployment time by 30% and supporting 200+ concurrent users in testing, demonstrating cloud-ready development.
+                    </p>
+                    <a href="https://github.com/VIHARI1106/Dockerized-Flask-App.git" target="_blank" class="text-indigo-400 hover:text-indigo-300 font-medium">
+                        View Project &rarr;
+                    </a>
+                </div>
+
+                <!-- Project Card 2: Speech-to-Text Application -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">Speech-to-Text Application</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        A real-time speech-to-text web app developed using JavaScript and the Deepgram API, leveraging AI concepts to enable 95% accurate transcription for 100+ audio samples.
+                    </p>
+                    <a href="https://github.com/VIHARI1106/speech-to-text-deepgram.git" target="_blank" class="text-indigo-400 hover:text-indigo-300 font-medium">
+                        View Project &rarr;
+                    </a>
+                </div>
+                
+                <!-- Project Card 3: Student Management System -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">Student Management System</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        A full-stack web application for managing student data, implementing RESTful APIs with Express and MongoDB, and featuring a responsive React UI.
+                    </p>
+                    <a href="https://github.com/VIHARI1106/student-management-system.git" target="_blank" class="text-indigo-400 hover:text-indigo-300 font-medium">
+                        View Project &rarr;
+                    </a>
+                </div>
+
+                <!-- Project Card 4: R Regression Project -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">R Regression Project</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        A data analysis project using R to perform regression analysis.
+                    </p>
+                    <a href="https://github.com/VIHARI1106/R-Regression-Project.git" target="_blank" class="text-indigo-400 hover:text-indigo-300 font-medium">
+                        View Project &rarr;
+                    </a>
+                </div>
+
+                <!-- Project Card 5: Word Wizard Dictionary -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">Word Wizard Dictionary</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        A web-based dictionary application.
+                    </p>
+                    <a href="https://github.com/VIHARI1106/word-wizard-dictionary.git" target="_blank" class="text-indigo-400 hover:text-indigo-300 font-medium">
+                        View Project &rarr;
+                    </a>
+                </div>
+
+                <!-- Project Card 6: Pixel Playground -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">Pixel Playground</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        A simple creative project.
+                    </p>
+                    <a href="https://github.com/VIHARI1106/pixel-playground.git" target="_blank" class="text-indigo-400 hover:text-indigo-300 font-medium">
+                        View Project &rarr;
+                    </a>
+                </div>
+
+            </div>
+        </section>
+        
+        <!-- Certifications Section -->
+        <section id="certifications" class="py-24 md:py-32">
+            <h2 class="text-4xl md:text-5xl font-bold text-white text-center mb-12">Certifications</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Certification Card 1: Infosys AI Foundation -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                    <div class="text-indigo-400 text-5xl mb-4">
+                        <span role="img" aria-label="certificate">🏆</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Infosys AI Foundation Certificate</h3>
+                    <p class="text-gray-400 mt-2 text-sm">Infosys Limited, 2025</p>
+                </div>
+                <!-- Certification Card 2: Programming in C -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                    <div class="text-indigo-400 text-5xl mb-4">
+                        <span role="img" aria-label="certificate">🏆</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Elite: Problem Solving Through Programming in C</h3>
+                    <p class="text-gray-400 mt-2 text-sm">NPTEL, IIT Kharagpur, 2025</p>
+                </div>
+                <!-- Certification Card 3: Programming in Java -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                    <div class="text-indigo-400 text-5xl mb-4">
+                        <span role="img" aria-label="certificate">🏆</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Elite: Programming in Java</h3>
+                    <p class="text-gray-400 mt-2 text-sm">NPTEL, IIT Kharagpur, Jan-Apr 2025</p>
+                </div>
+                <!-- Certification Card 4: Theory of Computation -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700 text-center">
+                    <div class="text-indigo-400 text-5xl mb-4">
+                        <span role="img" aria-label="certificate">🏆</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white">Theory of Computation</h3>
+                    <p class="text-gray-400 mt-2 text-sm">NPTEL, IIT Kharagpur, 2025</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="py-24 md:py-32">
+            <h2 class="text-4xl md:text-5xl font-bold text-white text-center mb-12">My Thoughts & Blog</h2>
+            <div id="blog-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">The Future of Web Development</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Exploring the rise of serverless architecture and AI-driven development tools. How will these technologies shape the next generation of web applications?
+                    </p>
+                    <p class="text-xs text-gray-500 mb-4">Published: August 20, 2024</p>
+                    <a href="#" class="text-indigo-400 hover:text-indigo-300 font-medium" onclick="showBlogPost('post1')">Read More &rarr;</a>
+                </div>
+
+                <!-- Blog Post 2 -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">My Journey with Docker</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        From a simple container to a streamlined deployment workflow. My experience with using Docker for scalable and efficient application deployment.
+                    </p>
+                    <p class="text-xs text-gray-500 mb-4">Published: July 15, 2024</p>
+                    <a href="#" class="text-indigo-400 hover:text-indigo-300 font-medium" onclick="showBlogPost('post2')">Read More &rarr;</a>
+                </div>
+
+                <!-- Blog Post 3 -->
+                <div class="card bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-700">
+                    <h3 class="text-2xl font-bold text-white mb-2">AI in Healthcare</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Analyzing the impact of artificial intelligence on modern healthcare. From diagnostics to personalized treatment plans, AI is a game-changer.
+                    </p>
+                    <p class="text-xs text-gray-500 mb-4">Published: June 10, 2024</p>
+                    <a href="#" class="text-indigo-400 hover:text-indigo-300 font-medium" onclick="showBlogPost('post3')">Read More &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Post Content Sections (Hidden by default) -->
+        <section id="post1-content" class="blog-post-content py-24 md:py-32 hidden">
+            <button onclick="hideBlogPosts()" class="text-indigo-400 hover:text-indigo-300 font-medium mb-8">&larr; Back to Blog</button>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">The Future of Web Development</h2>
+            <p class="text-gray-400 text-lg leading-relaxed mb-4">
+                The landscape of web development is constantly evolving, driven by innovations in cloud computing and artificial intelligence. Serverless architectures are reducing the operational overhead for developers, allowing us to focus more on code and less on infrastructure. Tools powered by AI are automating everything from code generation to debugging, making the development process faster and more efficient. As these trends continue, the future of web development will be defined by intelligent, scalable, and highly automated workflows.
+            </p>
+            <p class="text-gray-400 text-lg leading-relaxed">
+                This shift means that core skills in problem-solving and understanding fundamental concepts become even more critical. While tools can write code, it's the developer's insight and creativity that will continue to build truly innovative solutions.
+            </p>
+        </section>
+
+        <section id="post2-content" class="blog-post-content py-24 md:py-32 hidden">
+            <button onclick="hideBlogPosts()" class="text-indigo-400 hover:text-indigo-300 font-medium mb-8">&larr; Back to Blog</button>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">My Journey with Docker</h2>
+            <p class="text-gray-400 text-lg leading-relaxed mb-4">
+                When I first started deploying applications, I faced the classic "it works on my machine" problem. This changed completely when I discovered Docker. Docker containers encapsulate an application and its dependencies, ensuring it runs consistently across any environment.
+            </p>
+            <p class="text-gray-400 text-lg leading-relaxed">
+                My work on the Dockerized Flask Application project was a deep dive into this technology. I learned how to write Dockerfiles, manage images, and create multi-container applications. The ability to streamline the deployment process by 30% was a huge achievement and a testament to the power of containerization. This experience has been invaluable in my understanding of modern, cloud-native development.
+            </p>
+        </section>
+
+        <section id="post3-content" class="blog-post-content py-24 md:py-32 hidden">
+            <button onclick="hideBlogPosts()" class="text-indigo-400 hover:text-indigo-300 font-medium mb-8">&larr; Back to Blog</button>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">AI in Healthcare</h2>
+            <p class="text-gray-400 text-lg leading-relaxed mb-4">
+                Artificial intelligence is poised to revolutionize the healthcare industry. From analyzing medical images to predict diseases with greater accuracy to personalizing treatment plans for individual patients, AI's potential is immense.
+            </p>
+            <p class="text-gray-400 text-lg leading-relaxed">
+                My background in AI and passion for developing intelligent applications drives my interest in this field. I believe that by combining powerful AI models with well-engineered software, we can create tools that not only assist doctors but also empower patients to take control of their health. The applications are limitless, and this is an area where I'm excited to see more innovation.
+            </p>
+        </section>
+
+
+        <!-- Interests Section -->
+        <section id="interests" class="py-24 md:py-32">
+            <h2 class="text-4xl md:text-5xl font-bold text-white text-center mb-12">Interests & Hobbies</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center">
+                <div class="md:w-1/2 text-center md:text-left md:pr-12">
+                    <p class="text-gray-400 text-lg leading-relaxed mb-4">
+                        Beyond the world of code, I'm passionate about exploring various historical eras and staying informed on current events. In my downtime, I find creative expression and a sense of calm through painting. My communication skills are a key part of how I engage with these topics and people, whether through fostering conversations or collaborating with others.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 md:py-32">
+            <h2 class="text-4xl md:text-5xl font-bold text-white text-center mb-12">Contact Me</h2>
+            <div class="max-w-lg mx-auto bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-700">
+                <form action="#" method="POST">
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-300 font-medium mb-2">Name</label>
+                        <input type="text" id="name" name="name" class="w-full px-4 py-2 bg-gray-700 text-white rounded-lg border border-gray-600 focus:outline-none focus:border-indigo-500" placeholder="Your Name" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-300 font-medium mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="w-full px-4 py-2 bg-gray-700 text-white rounded-lg border border-gray-600 focus:outline-none focus:border-indigo-500" placeholder="your@email.com" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-300 font-medium mb-2">Message</label>
+                        <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 bg-gray-700 text-white rounded-lg border border-gray-600 focus:outline-none focus:border-indigo-500" placeholder="Your message..." required></textarea>
+                    </div>
+                    <button type="submit" name="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-full shadow-lg transition-transform duration-300 transform hover:scale-105">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-6 text-center text-gray-500 text-sm">
+        <div class="container mx-auto">
+            <p>&copy; 2024 Prabhugari Vihari. All Rights Reserved.</p>
+            <div class="mt-2 flex justify-center space-x-4">
+                <a href="https://www.linkedin.com/in/vihhari-prabhugari-a99649225" target="_blank" class="hover:text-white">LinkedIn</a>
+                <a href="https://github.com/VIHARI1106" target="_blank" class="hover:text-white">GitHub</a>
+                <a href="mailto:vihiriprabhugari@gmail.com" class="hover:text-white">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle and smooth scrolling
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const blogList = document.getElementById('blog-list');
+            const blogPostContents = document.querySelectorAll('.blog-post-content');
+
+            // Toggle mobile menu visibility
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Smooth scroll for nav links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    // Check if the href is just "#" to prevent the invalid selector error
+                    if (href === '#') {
+                        return;
+                    }
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    // Hide mobile menu after a link is clicked
+                    if (!mobileMenu.classList.contains('hidden')) {
+                         mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Function to show a specific blog post
+        function showBlogPost(postId) {
+            const blogList = document.getElementById('blog-list');
+            const blogPostContents = document.querySelectorAll('.blog-post-content');
+            
+            // Hide the main blog list
+            blogList.classList.add('hidden');
+            
+            // Hide all blog post content sections
+            blogPostContents.forEach(content => {
+                content.add('hidden');
+            });
+
+            // Show the selected blog post content
+            document.getElementById(`${postId}-content`).classList.remove('hidden');
+
+            // Scroll to the top of the blog post section
+            document.getElementById('blog').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Function to hide blog posts and show the main list
+        function hideBlogPosts() {
+            const blogList = document.getElementById('blog-list');
+            const blogPostContents = document.querySelectorAll('.blog-post-content');
+            
+            // Show the main blog list
+            blogList.classList.remove('hidden');
+
+            // Hide all blog post content sections
+            blogPostContents.forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Scroll back to the top of the blog section
+            document.getElementById('blog').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>
